@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Surprise 🎉</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background: pink;
+}
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Welcome 🎂</h1>
+<p>Enter your name</p>
+
+<input id="name" type="text">
+<br><br>
+<button onclick="start()">Start</button>
+
+<div id="main" style="display:none;">
+  <h2 id="msg"></h2>
+  <button onclick="show()">Click for Surprise 🎁</button>
+</div>
+
+<div id="surprise" style="display:none;">
+  <h1>🎉 Happy Birthday 🎉</h1>
+  <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" width="250">
+</div>
+
+<script>
+function start() {
+  let n = document.getElementById("name").value;
+  if(n=="") { alert("Enter name"); return; }
+
+  document.getElementById("msg").innerHTML = "Hello " + n + " 😍";
+  document.getElementById("main").style.display = "block";
+}
+
+function show() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
